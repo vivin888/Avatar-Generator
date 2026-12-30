@@ -1,32 +1,50 @@
-# Palm Orientation Module (`SignPhono v15`)
+# Palm Orientation Module (`SignPhono v15` — Execution Only)
 
-Clean 4-Language (`DGS`, `GSL`, `LSF`, `BSL`) 3D + Visual HamNoSys Palm Orientation pipeline covering all 8 palm tags (`hampalml`, `hampalmul`, `hampalmu`, `hampalmur`, `hampalmr`, `hampalmdr`, `hampalmd`, `hampalmdl`).
+Self-contained runtime for **HamNoSys Palm Orientation** prediction (`hampalml`, `hampalmul`, `hampalmu`, `hampalmur`, `hampalmr`, `hampalmdr`, `hampalmd`, `hampalmdl`) from raw `.mp4` sign videos.
 
 ## Folder Structure
 
 ```text
 palm_orientation/
 ├── README.md
-├── hamer/                                # HaMeR 3D hand reconstruction package, MediaPipe hand_landmarker.task & MANO data
+├── requirements.txt
+├── predict_palm_v15.py                    # Main CLI & Python execution entrypoint
+├── hamer/                                 # HaMeR 3D hand reconstruction + MediaPipe hand_landmarker.task + MANO data
 └── signphono_v2/
-    ├── hamnosys_geometry.py              # Fixed v15 inward-EFD 3D geometry, empirical angles & SO(3) axial roll
-    ├── video_preprocessor.py             # Border stripping, upper-body framing & lighting normalization
-    ├── stage1_pose_and_hands.py          # Stage 1 pose & hand tracking
-    ├── stage2_hamer_gpu.py               # Stage 2 FP16 HaMeR 3D hand reconstruction
-    ├── extract_rgb_crops.py              # Hand/body crop utilities
-    ├── extract_holdcore_rgb_v15.py       # Crisp 160x160 active hold-core RGB frame extraction
-    ├── build_clean_corpus_v15.py         # Clean 4-language corpus builder + fixed MeineDGS parser
-    ├── generate_hamer_mano_v15.py        # HaMeR-verified equal-balanced 3D-MANO hand generator (160/tag)
-    ├── train_geo3d_v15.py                # Multi-family 3D hand-pose ensemble + Circular SVR + 16-pair rerankers
-    ├── train_pure3d_transformer_v15.py   # Zero-visual-shortcut Pure-3D Hand Transformer (real + MANO + SO(3))
-    ├── train_vision3d_v15.py             # 100% real-only ConvNeXt-Tiny & Swin-Tiny 160x160 backbones
-    ├── eval_single_v15_final_super.py    # Zero-leakage calibration & blind evaluation
-    ├── checkpoints/                      # Small v15 weights (<100 MB) + Release v15-weights download guide for large weights
-    └── manifests/                        # Clean v15 split & corpus manifests (no videos)
+    ├── hamnosys_geometry.py               # Fixed v15 3D HamNoSys geometry & empirical wrist angles
+    ├── video_preprocessor.py              # Border stripping, upper-body crop & lighting cleanup
+    ├── extract_multimodal.py              # MediaPipe pose/hand tracker + FP16 HaMeR 3D hand extractor
+    ├── extract_rgb_crops.py               # Hand/body crop helpers
+    ├── v15_runtime.py                     # SignPhono v15 model architectures & calibrated fusion runtime
+    └── checkpoints/
+        ├── download_v15_weights.py        # 1-command downloader for the 4 large (>100 MB) v15 checkpoints
+        ├── signphono_pure3d_trans_v15.pt  # Included directly in Git (24.5 MB)
+        ├── signphono_single_v15_super_meta.joblib
+        └── signphono_single_v15_final_calibrated.joblib
 ```
 
-## Latest Blind Unseen Results (Clean 4-Language, 236 Unseen Videos)
+## Setup & Execution
 
-- **Exact Match:** `58.9%` (`139/236`)
-- **Within-±45°:** `89.8%` (`212/236`)
-- **Top-2 Accuracy:** `80.1%` (`189/236`)
+```bash
+# 1. Install dependencies
+pip install -r palm_orientation/requirements.txt
+
+# 2. Download the 4 large (>100 MB) SignPhono v15 trained weights into checkpoints/
+python palm_orientation/signphono_v2/checkpoints/download_v15_weights.py
+
+# 3. Place official HaMeR checkpoint (`hamer.ckpt`) in:
+#    palm_orientation/hamer/_DATA/hamer_ckpts/checkpoints/hamer.ckpt
+
+# 4. Run prediction on a sign video (CLI)
+python palm_orientation/predict_palm_v15.py path/to/video.mp4 --lang DGS
+```
+
+### Python Integration (For Merging With Other Modules)
+
+```python
+from palm_orientation.predict_palm_v15 import PalmOrientationV15Pipeline
+
+pipeline = PalmOrientationV15Pipeline()
+result = pipeline.predict_video("path/to/video.mp4", lang="DGS")
+# result -> {"palm_tag": "hampalml", "confidence": 0.87, "top2": [...], "efd_tag": "...", "probabilities": {...}}
+```
