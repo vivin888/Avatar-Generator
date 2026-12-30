@@ -7,6 +7,7 @@ Clean 4-Language (`DGS`, `GSL`, `LSF`, `BSL`) 3D + Visual HamNoSys Palm Orientat
 ```text
 palm_orientation/
 ├── README.md
+├── hamer/                                # HaMeR 3D hand reconstruction package, MediaPipe hand_landmarker.task & MANO data
 └── signphono_v2/
     ├── hamnosys_geometry.py              # Fixed v15 inward-EFD 3D geometry, empirical angles & SO(3) axial roll
     ├── video_preprocessor.py             # Border stripping, upper-body framing & lighting normalization
@@ -20,7 +21,8 @@ palm_orientation/
     ├── train_pure3d_transformer_v15.py   # Zero-visual-shortcut Pure-3D Hand Transformer (real + MANO + SO(3))
     ├── train_vision3d_v15.py             # 100% real-only ConvNeXt-Tiny & Swin-Tiny 160x160 backbones
     ├── eval_single_v15_final_super.py    # Zero-leakage calibration & blind evaluation
-    └── manifests/                        # Clean v15 split & corpus manifests (no videos or weights)
+    ├── checkpoints/                      # Small v15 weights (<100 MB) + Release v15-weights download guide for large weights
+    └── manifests/                        # Clean v15 split & corpus manifests (no videos)
 ```
 
 ## Latest Blind Unseen Results (Clean 4-Language, 236 Unseen Videos)
