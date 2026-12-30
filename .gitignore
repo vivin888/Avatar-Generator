@@ -42,6 +42,7 @@ Thumbs.db
 # Allow small tracked v15 weights & HaMeR MANO data inside palm_orientation/
 !palm_orientation/signphono_v2/checkpoints/
 !palm_orientation/signphono_v2/checkpoints/README.md
+!palm_orientation/signphono_v2/checkpoints/download_v15_weights.py
 !palm_orientation/signphono_v2/checkpoints/signphono_pure3d_trans_v15.pt
 !palm_orientation/signphono_v2/checkpoints/signphono_single_v15_*.joblib
 !palm_orientation/hamer/_DATA/data/**
