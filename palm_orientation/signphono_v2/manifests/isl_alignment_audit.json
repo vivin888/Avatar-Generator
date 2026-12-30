@@ -1,0 +1,4892 @@
+[
+ {
+  "stem": "isl_Angry",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 4.8,
+  "euler_err_deg": 11.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Wrong",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 21.2,
+  "euler_err_deg": 79.3,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_See [VEB]",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmur"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 27.1,
+  "euler_err_deg": 68.9,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Work [VEB]",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 33.2,
+  "euler_err_deg": 19.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_New Moon Day",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingero",
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 82.8,
+  "euler_err_deg": 166.4,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Fly [VEB]",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerr"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 114.2,
+  "euler_err_deg": 18.8,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_New Year",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingero",
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 45.0,
+  "euler_err_deg": 88.1,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Later",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmr"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 87.3,
+  "euler_err_deg": 82.1,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Morning",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmr"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 100.7,
+  "euler_err_deg": 132.8,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Time",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerdl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 58.5,
+  "euler_err_deg": 35.8,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Count [VEB]",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 35.5,
+  "euler_err_deg": 5.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Copy [VEB]",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 95.4,
+  "euler_err_deg": 35.4,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Result",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 51.9,
+  "euler_err_deg": 99.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Hindi",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmr"
+  ],
+  "efd_seq": [
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 137.8,
+  "euler_err_deg": 131.1,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Axe",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 29.3,
+  "euler_err_deg": 31.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Wire",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 38.4,
+  "euler_err_deg": 20.5,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Doctor",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 59.2,
+  "euler_err_deg": 75.5,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Injection",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmur"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 123.1,
+  "euler_err_deg": 11.0,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Auditorium or Hall",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerdl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 96.5,
+  "euler_err_deg": 110.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Factory",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 42.0,
+  "euler_err_deg": 83.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Fruit",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 55.8,
+  "euler_err_deg": 68.0,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Hindu",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmr"
+  ],
+  "efd_seq": [
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 101.9,
+  "euler_err_deg": 119.4,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Hockey",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdr"
+  ],
+  "efd_seq": [
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 44.9,
+  "euler_err_deg": 101.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Kite",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 45.1,
+  "euler_err_deg": 71.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Lose [VEB]",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 23.1,
+  "euler_err_deg": 87.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Volleyball",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 48.7,
+  "euler_err_deg": 14.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Four Times",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 40.7,
+  "euler_err_deg": 133.4,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Over",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 51.2,
+  "euler_err_deg": 53.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Which",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 20.2,
+  "euler_err_deg": 132.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Me",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmr"
+  ],
+  "efd_seq": [
+   "hamextfingeril"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 12.7,
+  "euler_err_deg": 19.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Our",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 51.0,
+  "euler_err_deg": 31.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_These",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 52.2,
+  "euler_err_deg": 52.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Those",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 35.5,
+  "euler_err_deg": 9.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_We",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmur"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 46.0,
+  "euler_err_deg": 51.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Advise",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 39.7,
+  "euler_err_deg": 2.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Allow",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerul",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 15.1,
+  "euler_err_deg": 38.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Clap",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 32.9,
+  "euler_err_deg": 34.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Dream",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdr"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 50.7,
+  "euler_err_deg": 8.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Encourage",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 56.1,
+  "euler_err_deg": 3.0,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Fight",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 18.0,
+  "euler_err_deg": 40.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Love",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 22.3,
+  "euler_err_deg": 48.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Reach",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 88.7,
+  "euler_err_deg": 51.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Tease",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 84.9,
+  "euler_err_deg": 66.3,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Different",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdr"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 79.0,
+  "euler_err_deg": 22.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Hungry",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeri"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 70.8,
+  "euler_err_deg": 77.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Less",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdr"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 80.5,
+  "euler_err_deg": 27.4,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_F",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 29.5,
+  "euler_err_deg": 43.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_O",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 17.1,
+  "euler_err_deg": 34.8,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_R",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 73.3,
+  "euler_err_deg": 57.9,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_T",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 6.7,
+  "euler_err_deg": 32.8,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Z",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 16.9,
+  "euler_err_deg": 7.5,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Eat [VEB] or Food",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 68.2,
+  "euler_err_deg": 25.8,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Teach or Train [VEB]",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 25.7,
+  "euler_err_deg": 2.5,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_12 or Twelve",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 8.7,
+  "euler_err_deg": 7.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_14 or Fourteen",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 9.9,
+  "euler_err_deg": 179.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_5,000,000 or Five Million",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 10.0,
+  "euler_err_deg": 163.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Think [VEB]",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 14.2,
+  "euler_err_deg": 111.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Know",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 22.2,
+  "euler_err_deg": 30.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Take Care",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 57.4,
+  "euler_err_deg": 108.6,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Alive",
+  "split": "test_single_356",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 28.3,
+  "euler_err_deg": 54.5,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Boy",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 52.0,
+  "euler_err_deg": 30.3,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Children",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 11.8,
+  "euler_err_deg": 16.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Father",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 73.0,
+  "euler_err_deg": 110.4,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Girl",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 57.7,
+  "euler_err_deg": 26.5,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Mother",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 13.0,
+  "euler_err_deg": 38.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Name",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 28.8,
+  "euler_err_deg": 62.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Person",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerur"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 16.7,
+  "euler_err_deg": 22.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Woman",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 26.5,
+  "euler_err_deg": 20.0,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Word",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 25.2,
+  "euler_err_deg": 63.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Bad",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 68.0,
+  "euler_err_deg": 24.3,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Good",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 12.0,
+  "euler_err_deg": 14.6,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Responsibility",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerui"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 59.3,
+  "euler_err_deg": 19.2,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Thank You",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingerol",
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 47.1,
+  "euler_err_deg": 39.4,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Body",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 23.2,
+  "euler_err_deg": 8.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Concentrate [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 16.3,
+  "euler_err_deg": 16.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Talk or Speak [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 38.4,
+  "euler_err_deg": 71.0,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Bowl",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 29.0,
+  "euler_err_deg": 2.4,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Bulb",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingerr"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 115.9,
+  "euler_err_deg": 178.8,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Cup",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 43.6,
+  "euler_err_deg": 44.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Key",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 27.9,
+  "euler_err_deg": 26.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Lock",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 45.1,
+  "euler_err_deg": 68.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Roof",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 13.0,
+  "euler_err_deg": 58.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Umbrella",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 57.4,
+  "euler_err_deg": 12.3,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Health",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 58.7,
+  "euler_err_deg": 101.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Water",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 66.3,
+  "euler_err_deg": 143.8,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Well",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 38.5,
+  "euler_err_deg": 15.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Rain",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 75.5,
+  "euler_err_deg": 42.2,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Bird",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol",
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 104.7,
+  "euler_err_deg": 29.2,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Crow",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol",
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 75.8,
+  "euler_err_deg": 18.6,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Lotus",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 67.2,
+  "euler_err_deg": 60.4,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Thorn",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 24.6,
+  "euler_err_deg": 64.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Tree",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 67.9,
+  "euler_err_deg": 3.5,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Gold",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 61.3,
+  "euler_err_deg": 4.6,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Silver",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 57.5,
+  "euler_err_deg": 92.8,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Day",
+  "split": "val",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 62.3,
+  "euler_err_deg": 17.3,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Date",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 54.3,
+  "euler_err_deg": 18.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Sunday",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 41.0,
+  "euler_err_deg": 84.7,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Monday",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 12.8,
+  "euler_err_deg": 28.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Tuesday",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 85.0,
+  "euler_err_deg": 133.4,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Thursday",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmdl",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 37.0,
+  "euler_err_deg": 20.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Friday",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 39.3,
+  "euler_err_deg": 14.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_January",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol",
+   "hamextfingerul",
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 53.3,
+  "euler_err_deg": 38.5,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_February",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd",
+   "hampalmdl",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 16.2,
+  "euler_err_deg": 34.7,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_March",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd",
+   "hampalml",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerol",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 8.8,
+  "euler_err_deg": 24.1,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_April",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl",
+   "hampalml",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerul",
+   "hamextfingeru",
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 31.3,
+  "euler_err_deg": 63.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_May",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmd",
+   "hampalmdl",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol",
+   "hamextfingerul",
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 62.4,
+  "euler_err_deg": 59.3,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_June",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerul",
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 23.6,
+  "euler_err_deg": 3.7,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Afternoon",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 27.6,
+  "euler_err_deg": 96.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Age",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 22.7,
+  "euler_err_deg": 93.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Evening",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 55.0,
+  "euler_err_deg": 70.5,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Late",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 69.8,
+  "euler_err_deg": 76.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Never",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 53.9,
+  "euler_err_deg": 26.4,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Next (Time)",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 36.0,
+  "euler_err_deg": 51.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Night",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 31.4,
+  "euler_err_deg": 45.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Often",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 23.6,
+  "euler_err_deg": 79.6,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Today",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 35.9,
+  "euler_err_deg": 6.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Tomorrow",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero",
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 40.7,
+  "euler_err_deg": 4.6,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Until",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 46.5,
+  "euler_err_deg": 12.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Yesterday",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingeri"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 83.3,
+  "euler_err_deg": 20.5,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Area",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 28.3,
+  "euler_err_deg": 13.8,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Temperature",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 15.6,
+  "euler_err_deg": 85.8,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Cheque",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 60.5,
+  "euler_err_deg": 109.6,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Coin",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 22.3,
+  "euler_err_deg": 137.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Money",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 57.2,
+  "euler_err_deg": 20.7,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_West (Side)",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 75.6,
+  "euler_err_deg": 76.7,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Certificate",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 27.6,
+  "euler_err_deg": 76.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_College",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 14.7,
+  "euler_err_deg": 23.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Discuss [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 77.5,
+  "euler_err_deg": 96.8,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Education",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerui",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 68.6,
+  "euler_err_deg": 64.0,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Exam Question",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 54.3,
+  "euler_err_deg": 81.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Intelligent",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 75.8,
+  "euler_err_deg": 105.5,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Laboratory",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 32.7,
+  "euler_err_deg": 39.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Learn [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 47.4,
+  "euler_err_deg": 84.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Library",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 4.5,
+  "euler_err_deg": 23.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Read [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 88.6,
+  "euler_err_deg": 67.0,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Answer [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 68.8,
+  "euler_err_deg": 73.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Understand [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 15.7,
+  "euler_err_deg": 10.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Uniform",
+  "split": "val",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 46.6,
+  "euler_err_deg": 30.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_University",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingerur"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 33.6,
+  "euler_err_deg": 21.9,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Write [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 43.4,
+  "euler_err_deg": 37.5,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Bench",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 31.3,
+  "euler_err_deg": 18.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Book",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 42.4,
+  "euler_err_deg": 103.5,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Chalk",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 6.9,
+  "euler_err_deg": 138.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Class",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 22.0,
+  "euler_err_deg": 6.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Desk",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 10.9,
+  "euler_err_deg": 114.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Pen",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 65.5,
+  "euler_err_deg": 25.1,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Tiffin Box",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 72.0,
+  "euler_err_deg": 16.0,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Water Bottle",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 64.7,
+  "euler_err_deg": 109.5,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Add [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 74.6,
+  "euler_err_deg": 125.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Center",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 82.8,
+  "euler_err_deg": 157.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Chemistry",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 37.2,
+  "euler_err_deg": 41.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Divide [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 66.2,
+  "euler_err_deg": 99.8,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Equator",
+  "split": "val",
+  "palm_seq": [
+   "hampalmu",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 77.4,
+  "euler_err_deg": 139.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Essay",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 22.4,
+  "euler_err_deg": 4.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_List",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 42.0,
+  "euler_err_deg": 155.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Science",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 44.7,
+  "euler_err_deg": 64.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Asia",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 59.0,
+  "euler_err_deg": 125.0,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Australia",
+  "split": "train",
+  "palm_seq": [
+   "hampalmul",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingeril"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 38.3,
+  "euler_err_deg": 133.0,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_England",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 10.2,
+  "euler_err_deg": 70.6,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_France",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 40.4,
+  "euler_err_deg": 12.4,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_West Indies",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 38.5,
+  "euler_err_deg": 47.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Tamil Nadu",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 61.5,
+  "euler_err_deg": 6.4,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Kanpur",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingerur"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 16.3,
+  "euler_err_deg": 8.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Vadodara",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 17.1,
+  "euler_err_deg": 73.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_English",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmr",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 25.0,
+  "euler_err_deg": 112.5,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Kannada",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmdl",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerul",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 48.2,
+  "euler_err_deg": 44.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Oriya",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 61.4,
+  "euler_err_deg": 66.1,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Tamil",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 68.3,
+  "euler_err_deg": 26.6,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Urdu",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 13.2,
+  "euler_err_deg": 35.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Computer",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 24.7,
+  "euler_err_deg": 17.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Hearing Aid",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 17.3,
+  "euler_err_deg": 43.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Television or T.V.",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 17.1,
+  "euler_err_deg": 33.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Video Camera",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 116.1,
+  "euler_err_deg": 101.2,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Carpenter",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmdl",
+   "hampalmd",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol",
+   "hamextfingero",
+   "hamextfingerr"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 16.6,
+  "euler_err_deg": 32.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Cement",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 51.7,
+  "euler_err_deg": 27.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Cobbler",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero",
+   "hamextfingeri",
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 32.2,
+  "euler_err_deg": 36.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Electrician",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 35.4,
+  "euler_err_deg": 34.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Farmer",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 45.1,
+  "euler_err_deg": 162.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Ladder",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 29.6,
+  "euler_err_deg": 72.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Needle",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 80.6,
+  "euler_err_deg": 159.0,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Tools",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 26.7,
+  "euler_err_deg": 116.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Weaver",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmu",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 32.3,
+  "euler_err_deg": 143.7,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Act [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 13.9,
+  "euler_err_deg": 8.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Actor",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmdl",
+   "hampalmd",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerul",
+   "hamextfingero",
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 46.5,
+  "euler_err_deg": 53.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Actress",
+  "split": "val",
+  "palm_seq": [
+   "hampalmdl",
+   "hampalmd",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerul",
+   "hamextfingero",
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 52.0,
+  "euler_err_deg": 48.1,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Ambulance",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd",
+   "hampalmul",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol",
+   "hamextfingero",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 57.3,
+  "euler_err_deg": 97.8,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Audiologist",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 81.1,
+  "euler_err_deg": 42.8,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Bandage",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 12.8,
+  "euler_err_deg": 3.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Calculator",
+  "split": "val",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerdl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 61.6,
+  "euler_err_deg": 79.2,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Clerk",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 35.9,
+  "euler_err_deg": 61.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Compass (For Direction)",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 107.3,
+  "euler_err_deg": 127.2,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Coolie",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 99.1,
+  "euler_err_deg": 104.6,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Engineer",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 65.0,
+  "euler_err_deg": 57.8,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Lecturer",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 32.6,
+  "euler_err_deg": 33.5,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Nurse",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 46.1,
+  "euler_err_deg": 83.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Officer",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 41.4,
+  "euler_err_deg": 19.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Operation",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 21.0,
+  "euler_err_deg": 44.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Profit",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 11.2,
+  "euler_err_deg": 20.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Tablet",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 59.8,
+  "euler_err_deg": 59.4,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Teacher",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 42.6,
+  "euler_err_deg": 6.5,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Thermometer",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 17.4,
+  "euler_err_deg": 50.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Typewriter",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 28.1,
+  "euler_err_deg": 6.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Typist",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 18.6,
+  "euler_err_deg": 13.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_X-Ray",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 68.4,
+  "euler_err_deg": 75.2,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Bridge",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerul",
+   "hamextfingerdl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 51.5,
+  "euler_err_deg": 38.8,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Cinema House",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 60.3,
+  "euler_err_deg": 32.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Office",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 49.2,
+  "euler_err_deg": 21.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Zoo",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 37.0,
+  "euler_err_deg": 41.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Email",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 70.7,
+  "euler_err_deg": 57.9,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Interpreter",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 29.3,
+  "euler_err_deg": 43.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Letter",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 62.0,
+  "euler_err_deg": 121.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Money Order",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 53.5,
+  "euler_err_deg": 147.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Accident",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 28.3,
+  "euler_err_deg": 6.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Autorickshaw",
+  "split": "val",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingerdl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 42.9,
+  "euler_err_deg": 100.7,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Car",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 35.1,
+  "euler_err_deg": 60.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Cycle",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 34.5,
+  "euler_err_deg": 20.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Jeep",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 61.7,
+  "euler_err_deg": 57.1,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Slow [ADE]",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 90.2,
+  "euler_err_deg": 113.1,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Taxi",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 34.9,
+  "euler_err_deg": 68.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Van",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 82.5,
+  "euler_err_deg": 127.2,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Aeroplane",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 67.0,
+  "euler_err_deg": 36.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Boat",
+  "split": "train",
+  "palm_seq": [
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 39.9,
+  "euler_err_deg": 42.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Engine",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero",
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 19.9,
+  "euler_err_deg": 65.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_T. C. (Ticket Collector)",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 76.6,
+  "euler_err_deg": 122.5,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Ticket",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 5.9,
+  "euler_err_deg": 33.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Track",
+  "split": "val",
+  "palm_seq": [
+   "hampalml",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 8.5,
+  "euler_err_deg": 43.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Train (Railway)",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 38.1,
+  "euler_err_deg": 8.5,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Apple",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 48.1,
+  "euler_err_deg": 14.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Mango",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 28.4,
+  "euler_err_deg": 50.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Orange (Fruit)",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 80.3,
+  "euler_err_deg": 117.5,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Cabbage",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmu",
+   "hampalmd",
+   "hampalmul"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 96.2,
+  "euler_err_deg": 126.5,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Carrot",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 40.2,
+  "euler_err_deg": 66.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Cauliflower",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu",
+   "hampalmur"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingerur"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 29.8,
+  "euler_err_deg": 68.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Cucumber",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmur",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 95.7,
+  "euler_err_deg": 84.0,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Onion",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmu",
+   "hampalml",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 13.9,
+  "euler_err_deg": 104.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Tomato",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 14.0,
+  "euler_err_deg": 13.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Vegetable",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 86.1,
+  "euler_err_deg": 8.3,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_White Gourd",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerul",
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 69.3,
+  "euler_err_deg": 116.2,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Wheat",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmr",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 51.8,
+  "euler_err_deg": 7.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Art",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 13.7,
+  "euler_err_deg": 21.3,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Bhangra",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 8.8,
+  "euler_err_deg": 20.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Cinema",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 16.6,
+  "euler_err_deg": 36.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Circus",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerul",
+   "hamextfingeru",
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 79.7,
+  "euler_err_deg": 9.8,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Clown",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeri",
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 85.4,
+  "euler_err_deg": 104.0,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Dance",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 68.0,
+  "euler_err_deg": 162.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Tabla",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 27.7,
+  "euler_err_deg": 11.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Whistle",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 47.0,
+  "euler_err_deg": 17.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Christmas",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerul",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 27.6,
+  "euler_err_deg": 41.5,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Eid",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 20.3,
+  "euler_err_deg": 36.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Cream",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 40.7,
+  "euler_err_deg": 96.9,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Tie (Dressware)",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 35.6,
+  "euler_err_deg": 27.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Allah",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 17.9,
+  "euler_err_deg": 51.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Angel",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 73.7,
+  "euler_err_deg": 4.3,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Bell",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 58.2,
+  "euler_err_deg": 61.6,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Bible",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 56.2,
+  "euler_err_deg": 17.4,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Buddha",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 29.8,
+  "euler_err_deg": 10.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Christian",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeri"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 53.5,
+  "euler_err_deg": 152.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Church",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 48.1,
+  "euler_err_deg": 112.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Jain",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 16.7,
+  "euler_err_deg": 66.8,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Jesus",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 30.2,
+  "euler_err_deg": 3.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Temple",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 63.3,
+  "euler_err_deg": 20.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Badminton",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 40.9,
+  "euler_err_deg": 56.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Ball",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 38.8,
+  "euler_err_deg": 0.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Basketball",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 15.6,
+  "euler_err_deg": 67.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Boxing",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 63.8,
+  "euler_err_deg": 31.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Chess",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerd"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 45.3,
+  "euler_err_deg": 12.9,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Cricket",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingeror"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 36.1,
+  "euler_err_deg": 33.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Karate",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 11.1,
+  "euler_err_deg": 16.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Olympics",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 53.2,
+  "euler_err_deg": 134.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Tennis",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 81.1,
+  "euler_err_deg": 13.6,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Tie (Game-Draw or Both Win)",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 28.3,
+  "euler_err_deg": 39.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Trophy",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 25.6,
+  "euler_err_deg": 14.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Win [VEB]",
+  "split": "train",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 31.1,
+  "euler_err_deg": 47.5,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Wrestling",
+  "split": "train",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 77.6,
+  "euler_err_deg": 28.3,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Black",
+  "split": "train",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 70.4,
+  "euler_err_deg": 106.7,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Brown",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 27.3,
+  "euler_err_deg": 82.2,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Grey",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 90.8,
+  "euler_err_deg": 16.4,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Behind",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 116.4,
+  "euler_err_deg": 90.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Between",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerdo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 67.5,
+  "euler_err_deg": 18.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Up",
+  "split": "val",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 7.0,
+  "euler_err_deg": 134.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_When",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 15.7,
+  "euler_err_deg": 34.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Where",
+  "split": "val",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 14.0,
+  "euler_err_deg": 38.9,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Who",
+  "split": "val",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 26.3,
+  "euler_err_deg": 12.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Himself",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingero",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 59.4,
+  "euler_err_deg": 13.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Accept",
+  "split": "train",
+  "palm_seq": [
+   "hampalml",
+   "hampalmdr"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingeril"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 18.2,
+  "euler_err_deg": 51.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Bake",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerol",
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 28.0,
+  "euler_err_deg": 86.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Bend",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmd",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 40.3,
+  "euler_err_deg": 87.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Chase",
+  "split": "val",
+  "palm_seq": [
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 24.4,
+  "euler_err_deg": 22.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Close",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 54.7,
+  "euler_err_deg": 5.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Develop",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 65.8,
+  "euler_err_deg": 146.3,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Fall",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmd",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 11.3,
+  "euler_err_deg": 97.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Finish",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmu",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 21.2,
+  "euler_err_deg": 177.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Hang",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdr",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeril",
+   "hamextfingeruo"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 82.1,
+  "euler_err_deg": 156.8,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Hold",
+  "split": "val",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 67.9,
+  "euler_err_deg": 59.4,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Meet",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 75.7,
+  "euler_err_deg": 100.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Search",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 19.0,
+  "euler_err_deg": 56.7,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Tear",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 47.4,
+  "euler_err_deg": 1.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Throw",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeri",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 82.1,
+  "euler_err_deg": 29.0,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Try",
+  "split": "val",
+  "palm_seq": [
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 39.4,
+  "euler_err_deg": 146.7,
+  "two_hand_conflict": true,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Tie [VEB]",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl",
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 32.1,
+  "euler_err_deg": 84.6,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Hearing",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmdl"
+  ],
+  "efd_seq": [
+   "hamextfingeru",
+   "hamextfingerul"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 19.4,
+  "euler_err_deg": 12.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Sad",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 31.0,
+  "euler_err_deg": 47.0,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Sign",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 35.8,
+  "euler_err_deg": 14.1,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Arrive",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmur",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerui",
+   "hamextfingerol"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 101.7,
+  "euler_err_deg": 76.9,
+  "two_hand_conflict": true,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Sit [VEB] or Chair",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 28.6,
+  "euler_err_deg": 3.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Bring or Guide or Lead",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 26.8,
+  "euler_err_deg": 39.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Omit or Refuse or Reject or Avoid",
+  "split": "train",
+  "palm_seq": [
+   "hampalmdr",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 43.8,
+  "euler_err_deg": 3.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_4 or Four",
+  "split": "val",
+  "palm_seq": [
+   "hampalmu"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 12.2,
+  "euler_err_deg": 172.3,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_700 or Seven Hundred",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalml",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 88.9,
+  "euler_err_deg": 174.9,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Loss",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmu",
+   "hampalmd"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 27.7,
+  "euler_err_deg": 102.4,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Hill",
+  "split": "train",
+  "palm_seq": [
+   "hampalmr",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 48.0,
+  "euler_err_deg": 90.8,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Germany",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": true,
+  "efd_ang_deg": 12.5,
+  "euler_err_deg": 44.4,
+  "two_hand_conflict": false,
+  "status": "MISMATCHED_SIGML"
+ },
+ {
+  "stem": "isl_Complain",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmd",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerul",
+   "hamextfingeru"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 12.1,
+  "euler_err_deg": 86.9,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Keyboard",
+  "split": "test_continuous",
+  "palm_seq": [
+   "hampalmd",
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingero"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 24.4,
+  "euler_err_deg": 47.2,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ },
+ {
+  "stem": "isl_Regular",
+  "split": "val",
+  "palm_seq": [
+   "hampalml"
+  ],
+  "efd_seq": [
+   "hamextfingerl"
+  ],
+  "has_mouthpicture": false,
+  "efd_ang_deg": 19.9,
+  "euler_err_deg": 1.5,
+  "two_hand_conflict": false,
+  "status": "VERIFIED_ALIGNED"
+ }
+]
