@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Datasets, Videos & Raw Media (never commit training/testing videos)
+*.mp4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.webm
+FYP-DataSet-main/
+downloaded_dgs_dataset/
+balanced_8tag_dataset/
+ori_dataset/
+Test_run_48_frame_by_frame/
+
+# Feature Caches & Heavy Model Checkpoints (>100 MB GitHub limit)
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.npz
+*.npy
+*.pkl
+cache_*/
+checkpoints/
+catboost_info/
+_v15_ram_cache.pt
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
