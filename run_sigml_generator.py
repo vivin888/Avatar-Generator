@@ -350,64 +350,88 @@ def run_movement(video_path: str) -> Dict[str, Any]:
 
 
 # ---------------------------------------------------------------------------
-# FINAL PHONETIC ASSEMBLY (HamNoSys Order + SiGML XML)
+# FINAL PHONETIC ASSEMBLY (Formal HamNoSys CFG Linter + CWASA SiGML XML)
 # ---------------------------------------------------------------------------
-def build_final_hamnosys_and_sigml(outputs: Dict[str, Any], gloss: str = "sign") -> tuple[List[str], str]:
-    tokens: List[str] = []
+def build_final_hamnosys_and_sigml(outputs: Dict[str, Any], gloss: str = "sign") -> tuple[List[str], List[str], str]:
+    """
+    Collects module predictions in strict SiGML/HamNoSys 4-pillar order:
+      1. Handshape (+ Two-Handed Symmetry & Handshape Modifiers)
+      2. Hand Orientation (Extended Finger Direction + Palm Orientation)
+      3. Location
+      4. Movement (V8 Neural + Movement 1 + Movement 2)
 
-    def add(tok: Optional[str]):
-        if tok and isinstance(tok, str) and tok.startswith("ham") and tok != "none" and tok not in tokens:
-            tokens.append(tok)
+    Then applies the formal ANTLR Ham4Parser / CWASA CFG Grammar Linter
+    (grammar/sigml_grammar_linter.py + grammar/cwasa_token_map.json):
+      Sign ::= [Symmetry] Handshape [ThumbMod] [BendMod]
+               ExtFingerOri PalmOri [Location [SideRel] [Contact|Dist]]
+               [Movement [PathShape*] [MovementSize] [MovementMod] [Repetition]]
+    """
+    gram_dir = ROOT / "grammar"
+    linter = _load_module_isolated(
+        "sigml_cfg_linter",
+        gram_dir / "sigml_grammar_linter.py",
+        [gram_dir],
+    )
 
-    # 1. Two-handed symmetry operator (if two-handed)
+    raw_tokens: List[str] = []
+
+    def add_raw(tok: Optional[str]):
+        if tok and isinstance(tok, str):
+            t = tok.strip()
+            if t.startswith("ham") and t.lower() != "none":
+                raw_tokens.append(t)
+
+    # [Symmetry] (precedes Handshape in HamNoSys/CWASA CFG)
     dh = outputs.get("dual_hands", {})
     dh_tag = (dh.get("label") or dh.get("final")) if isinstance(dh, dict) else None
     if dh_tag in ("hamsymmlr", "hamsymmpar", "hamalternatingmotion", "hamnonipsi"):
-        add(dh_tag)
+        add_raw(dh_tag)
 
-    # 2. Handshape + modifiers
+    # 1. HANDSHAPE (+ thumb / bend modifiers)
     hs = outputs.get("handshape", {})
     if isinstance(hs, dict):
-        add(hs.get("handshape"))
+        add_raw(hs.get("handshape"))
         for m in hs.get("modifiers", []):
-            add(m)
+            add_raw(m)
 
-    # 3. Hand Orientation: Extended Finger Direction -> Palm Orientation
+    # 2. HAND ORIENTATION (Extended Finger Direction -> Palm Orientation)
     pd = outputs.get("pointing_direction", {})
     if isinstance(pd, dict):
-        add(pd.get("ext_finger"))
+        add_raw(pd.get("ext_finger"))
 
     po = outputs.get("palm_orientation", {})
     if isinstance(po, dict):
-        add(po.get("palm_tag"))
+        add_raw(po.get("palm_tag"))
 
-    # 4. Location
+    # 3. LOCATION
     loc = outputs.get("location", {})
     if isinstance(loc, dict):
-        add(loc.get("location"))
+        add_raw(loc.get("location"))
 
-    # 5. Movement (V8 primary movement + Movement 1/2 modifiers)
+    # 4. MOVEMENT (V8 primary movement + Movement 1 path/manner/repetition + Movement 2)
     mv = outputs.get("movement", {})
     if isinstance(mv, dict):
         v8_m = mv.get("movement_v8")
-        if isinstance(v8_m, str) and v8_m.startswith("ham"):
-            add(v8_m)
+        if isinstance(v8_m, str) and v8_m.startswith("ham") and v8_m != "hamnomotion":
+            add_raw(v8_m)
         m1 = mv.get("movement1")
-        if isinstance(m1, str):
+        if isinstance(m1, str) and not m1.startswith("error:"):
             for tok in m1.split():
-                # Add manner/repetition/path modifiers from Movement 1 without duplicating primary direction
-                if tok.startswith("ham") and not (tok.startswith("hammove") and any(t.startswith(("hammove", "hamcircle")) for t in tokens)):
-                    add(tok)
+                add_raw(tok)
         m2 = mv.get("movement2")
         if isinstance(m2, dict):
             m2_fin = m2.get("final") or m2.get("movement")
             if isinstance(m2_fin, str):
                 for tok in m2_fin.split():
-                    add(tok)
+                    add_raw(tok)
 
-    # Build SiGML XML
-    body = "\n".join(f"      <{t}/>" for t in tokens)
-    sigml = f"""<sigml>
+    # Enforce strict ANTLR Ham4Parser / CWASA CFG grammar rules & slot ordering
+    cfg_tokens = linter.sanitize_hamnosys_sequence(raw_tokens, preserve_structure=False)
+
+    # Build CWASA-compliant SiGML XML and sanitize
+    body = "\n".join(f"      <{t}/>" for t in cfg_tokens)
+    sigml = f"""<?xml version="1.0" encoding="utf-8"?>
+<sigml>
   <hns_sign gloss="{gloss}">
     <hamnosys_nonmanual/>
     <hamnosys_manual>
@@ -415,7 +439,8 @@ def build_final_hamnosys_and_sigml(outputs: Dict[str, Any], gloss: str = "sign")
     </hamnosys_manual>
   </hns_sign>
 </sigml>"""
-    return tokens, sigml
+    sigml = linter.sanitize_sigml_xml(sigml)
+    return raw_tokens, cfg_tokens, sigml
 
 
 def main():
@@ -434,8 +459,8 @@ def main():
     outputs: Dict[str, Any] = {}
 
     for key, fn in [
-        ("dual_hands", lambda: run_dual_hands(str(vp))),
         ("handshape", lambda: run_handshape(str(vp))),
+        ("dual_hands", lambda: run_dual_hands(str(vp))),
         ("pointing_direction", lambda: run_pointing_direction(str(vp))),
         ("palm_orientation", lambda: run_palm_orientation(
             str(vp),
@@ -451,29 +476,37 @@ def main():
         except Exception as exc:
             outputs[key] = {"error": str(exc)}
 
-    tokens, sigml = build_final_hamnosys_and_sigml(outputs, gloss=vp.stem)
+    raw_tokens, cfg_tokens, sigml = build_final_hamnosys_and_sigml(outputs, gloss=vp.stem)
 
-    print("\n===== MODULE OUTPUTS =====")
-    print(f"Two-Handed       : {outputs.get('dual_hands')}")
-    print(f"Handshape        : {outputs.get('handshape')}")
-    print(f"Extended Finger  : {outputs.get('pointing_direction')}")
-    print(f"Palm Orientation : {outputs.get('palm_orientation')}")
-    print(f"Location         : {outputs.get('location')}")
+    print("\n===== MODULE OUTPUTS (SiGML PHONETIC ORDER) =====")
+    print("[1. Handshape]")
+    print(f"  Handshape        : {outputs.get('handshape')}")
+    print(f"  Two-Handed       : {outputs.get('dual_hands')}")
+    print("[2. Hand Orientation]")
+    print(f"  Extended Finger  : {outputs.get('pointing_direction')}")
+    print(f"  Palm Orientation : {outputs.get('palm_orientation')}")
+    print("[3. Location]")
+    print(f"  Location         : {outputs.get('location')}")
+    print("[4. Movement]")
     mv = outputs.get("movement", {})
     if isinstance(mv, dict):
-        print(f"Movement (V8)    : {mv.get('movement_v8')}")
-        print(f"Movement 1       : {mv.get('movement1')}")
+        print(f"  Movement (V8)    : {mv.get('movement_v8')}")
+        print(f"  Movement 1       : {mv.get('movement1')}")
         m2 = mv.get("movement2")
         if isinstance(m2, dict) and "trajectory" in m2 and len(m2["trajectory"]) > 8:
             m2_disp = {k: (v[:8] + ["..."] if k == "trajectory" else v) for k, v in m2.items()}
-            print(f"Movement 2       : {m2_disp}")
+            print(f"  Movement 2       : {m2_disp}")
         else:
-            print(f"Movement 2       : {m2}")
+            print(f"  Movement 2       : {m2}")
     else:
-        print(f"Movement         : {mv}")
+        print(f"  Movement         : {mv}")
+
+    print("\n===== CFG GRAMMAR LINTER =====")
+    print(f"  Raw Tokens       : {' '.join(raw_tokens)}")
+    print(f"  CFG Validated    : {' '.join(cfg_tokens)}")
 
     print("\n========== FINAL HAMNOSYS ==========")
-    print(" ".join(tokens))
+    print(" ".join(cfg_tokens))
 
     print("\n========== FINAL SIGML XML ==========")
     print(sigml)
