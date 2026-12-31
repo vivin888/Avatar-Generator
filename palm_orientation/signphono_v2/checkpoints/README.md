@@ -18,4 +18,4 @@ Download and automatically reassemble + SHA-256 verify all 4 checkpoints in one 
 python palm_orientation/signphono_v2/checkpoints/download_v15_weights.py
 ```
 Release page:
-https://github.com/vivin888/Avatar-Generator-FYP--Active_Hybrid_Pipeline/releases/tag/v15-weights
+https://github.com/vivin888/Avatar-Generator-FYP/releases/tag/v15-weights

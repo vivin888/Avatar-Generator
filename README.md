@@ -13,8 +13,8 @@ This repository uses feature branches off `main` so each team member can upload 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/vivin888/Avatar-Generator-FYP--Active_Hybrid_Pipeline.git
-cd Avatar-Generator-FYP--Active_Hybrid_Pipeline
+git clone https://github.com/vivin888/Avatar-Generator-FYP.git
+cd Avatar-Generator-FYP
 
 # 2. Create a new branch from main for your module (e.g., handshape, location, movement)
 git checkout main
