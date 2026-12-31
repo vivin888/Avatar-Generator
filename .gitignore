@@ -9,6 +9,7 @@ env/
 
 # Datasets, Videos & Raw Media
 *.mp4
+!sample_videos/*.mp4
 *.mov
 *.MOV
 *.avi
