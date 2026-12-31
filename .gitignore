@@ -25,6 +25,7 @@ Test_run_48_frame_by_frame/
 *.pth
 *.ckpt
 *.joblib
+!pointing_direction/pointing_rf.joblib
 *.npz
 *.npy
 *.pkl
