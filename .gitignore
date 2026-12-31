@@ -7,7 +7,7 @@ __pycache__/
 venv/
 env/
 
-# Datasets, Videos & Raw Media (never commit training/testing videos)
+# Datasets, Videos & Raw Media
 *.mp4
 *.mov
 *.MOV
@@ -20,18 +20,15 @@ balanced_8tag_dataset/
 ori_dataset/
 Test_run_48_frame_by_frame/
 
-# Feature Caches & Heavy Model Checkpoints (>100 MB GitHub limit)
-*.pt
-*.pth
+# Heavy Caches & >100 MB Checkpoints (hosted in GitHub Release v15-weights)
 *.ckpt
-*.joblib
-*.npz
 *.npy
-*.pkl
 cache_*/
-checkpoints/
 catboost_info/
 _v15_ram_cache.pt
+palm_orientation/signphono_v2/checkpoints/signphono_vision3d_v15_*.pt
+palm_orientation/signphono_v2/checkpoints/signphono_geo3d_v15.joblib
+palm_orientation/hamer/_DATA/hamer_ckpts/checkpoints/
 
 # OS & Editor
 .DS_Store
