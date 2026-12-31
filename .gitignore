@@ -38,3 +38,9 @@ _v15_ram_cache.pt
 Thumbs.db
 .vscode/
 .idea/
+
+# Allow lightweight V7 handshape weights inside handshape/weights/
+!handshape/weights/
+!handshape/weights/v7_dgs_handshape_resnet.pth
+!handshape/weights/v7_encoders.json
+!handshape/weights/hand_landmarker.task
