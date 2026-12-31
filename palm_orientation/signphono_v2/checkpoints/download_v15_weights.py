@@ -4,7 +4,7 @@ import json
 import urllib.request
 from pathlib import Path
 
-BASE_URL = "https://github.com/vivin888/Avatar-Generator-FYP/releases/download/v15-weights"
+BASE_URL = "https://github.com/vivin888/Avatar-Generator/releases/download/v15-weights"
 CK_DIR = Path(__file__).resolve().parent
 
 

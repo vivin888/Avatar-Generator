@@ -1,4 +1,4 @@
-# Avatar-Generator-FYP — Active Hybrid Pipeline
+# Avatar-Generator — Active Hybrid Pipeline
 
 Multilingual Sign Language Video-to-HamNoSys/SiGML Avatar Generation Pipeline (Final Year Project).
 
@@ -13,8 +13,8 @@ This repository uses feature branches off `main` so each team member can upload 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/vivin888/Avatar-Generator-FYP.git
-cd Avatar-Generator-FYP
+git clone https://github.com/vivin888/Avatar-Generator.git
+cd Avatar-Generator
 
 # 2. Create a new branch from main for your module (e.g., handshape, location, movement)
 git checkout main
