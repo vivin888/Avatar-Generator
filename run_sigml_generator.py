@@ -75,12 +75,30 @@ def run_dual_hands(video_path: str) -> Dict[str, Any]:
 
 
 # ---------------------------------------------------------------------------
-# 2. HANDSHAPE MODULE (handshape/)
+# 2. HANDSHAPE MODULE (handshape/ — V7 128-D SkeletalHandResNet on HaMeR 3D)
 # ---------------------------------------------------------------------------
-def run_handshape(video_path: str) -> Dict[str, Any]:
+def _rot6d_to_rotmat(hp90: np.ndarray) -> np.ndarray:
+    """Reconstructs exact (T, 15, 3, 3) MANO hand_pose rotation matrices from 6D representation."""
+    T = len(hp90)
+    r6 = hp90.astype(np.float32).reshape(T, 15, 2, 3)
+    c0 = r6[:, :, 0, :]
+    c0 = c0 / (np.linalg.norm(c0, axis=-1, keepdims=True) + 1e-8)
+    c1 = r6[:, :, 1, :]
+    c1 = c1 - np.sum(c0 * c1, axis=-1, keepdims=True) * c0
+    c1 = c1 / (np.linalg.norm(c1, axis=-1, keepdims=True) + 1e-8)
+    c2 = np.cross(c0, c1)
+    return np.stack([c0, c1, c2], axis=-1).astype(np.float32)
+
+
+def run_handshape(video_path: str, hamer_feats: Optional[Dict[str, np.ndarray]] = None) -> Dict[str, Any]:
     hs_dir = ROOT / "handshape"
     hs_mod = _load_module_isolated("hs_predict_v7", hs_dir / "predict_handshape_v7.py", [hs_dir])
     predictor = hs_mod.HandshapeV7Predictor(weights_dir=hs_dir / "weights")
+    if hamer_feats is not None and "kps_3d" in hamer_feats and "hand_pose90" in hamer_feats:
+        kps_3d = hamer_feats["kps_3d"].astype(np.float32)
+        hand_pose = _rot6d_to_rotmat(hamer_feats["hand_pose90"])
+        wrist_2d = hamer_feats["aux"][:, 3:5].astype(np.float32) if "aux" in hamer_feats else None
+        return predictor.predict_from_hamer(kps_3d, hand_pose, wrist_2d)
     return predictor.predict_video(video_path)
 
 
@@ -99,26 +117,41 @@ def run_pointing_direction(video_path: str) -> Dict[str, Any]:
 
 
 # ---------------------------------------------------------------------------
-# 4. PALM ORIENTATION MODULE (palm_orientation/)
+# 4. PALM ORIENTATION MODULE (palm_orientation/) + SHARED HaMeR 3D EXTRACTOR
 # ---------------------------------------------------------------------------
-def run_palm_orientation(
-    video_path: str,
-    lang: Optional[str] = None,
-    ckpt_dir: Optional[Path] = None,
-    hamer_dir: Optional[Path] = None,
-) -> Dict[str, Any]:
+def extract_shared_hamer_features(video_path: str, hamer_dir: Optional[Path] = None) -> Optional[Dict[str, np.ndarray]]:
+    """Runs HaMeR 3D MANO extraction once so both Handshape V7 and Palm Orientation v15 share it."""
     po_dir = ROOT / "palm_orientation"
     po_str = str(po_dir)
     if po_str not in sys.path:
         sys.path.insert(0, po_str)
     import signphono_v2.extract_multimodal as em  # type: ignore
 
-    # Allow overriding HaMeR directory via --hamer-dir or HAMER_DIR env var
     resolved_hamer = hamer_dir or (Path(os.environ["HAMER_DIR"]) if os.environ.get("HAMER_DIR") else None)
     if resolved_hamer is not None and (resolved_hamer / "_DATA" / "hamer_ckpts" / "checkpoints" / "hamer.ckpt").exists():
         em.HAMER_DIR = resolved_hamer
         if str(resolved_hamer) not in sys.path:
             sys.path.insert(0, str(resolved_hamer))
+
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+    engine = em.HaMeRMultimodalEngine(device=device, batch_size=8, use_fp16=(device == "cuda"))
+    d = engine.extract_video(video_path, max_active_frames=36)
+    if d is None or len(d.get("palm_n6", [])) < 3:
+        return None
+    return d
+
+
+def run_palm_orientation(
+    video_path: str,
+    lang: Optional[str] = None,
+    ckpt_dir: Optional[Path] = None,
+    hamer_dir: Optional[Path] = None,
+    hamer_feats: Optional[Dict[str, np.ndarray]] = None,
+) -> Dict[str, Any]:
+    po_dir = ROOT / "palm_orientation"
+    po_str = str(po_dir)
+    if po_str not in sys.path:
+        sys.path.insert(0, po_str)
 
     from signphono_v2.v15_runtime import SignPhonoV15Predictor  # type: ignore
 
@@ -128,12 +161,7 @@ def run_palm_orientation(
             k: ({"svc": v[0], "lgb": v[1]} if isinstance(v, tuple) else v)
             for k, v in predictor.b15["pair_rerankers"].items()
         }
-    engine = em.HaMeRMultimodalEngine(
-        device=str(predictor.device),
-        batch_size=8,
-        use_fp16=(predictor.device.type == "cuda"),
-    )
-    d = engine.extract_video(video_path, max_active_frames=36)
+    d = hamer_feats if hamer_feats is not None else extract_shared_hamer_features(video_path, hamer_dir=hamer_dir)
     if d is None or len(d.get("palm_n6", [])) < 3:
         raise RuntimeError(f"Could not extract dominant-hand 3D features from video: {video_path}")
     return predictor.predict_from_features(d, d["hand_rgb"], d["body_rgb"], d["hand_pos"], lang=lang)
@@ -457,16 +485,30 @@ def main():
         raise FileNotFoundError(f"Input video not found: {vp}")
 
     outputs: Dict[str, Any] = {}
+    hamer_dir_p = Path(args.hamer_dir) if args.hamer_dir else None
+
+    # Run MediaPipe path-based Extended Finger first (before HaMeR loads)
+    try:
+        outputs["pointing_direction"] = run_pointing_direction(str(vp))
+    except Exception as exc:
+        outputs["pointing_direction"] = {"error": str(exc)}
+
+    # Extract HaMeR 3D MANO features once (shared by Handshape V7 + Palm Orientation v15)
+    hamer_feats = None
+    try:
+        hamer_feats = extract_shared_hamer_features(str(vp), hamer_dir=hamer_dir_p)
+    except Exception:
+        hamer_feats = None
 
     for key, fn in [
-        ("handshape", lambda: run_handshape(str(vp))),
+        ("handshape", lambda: run_handshape(str(vp), hamer_feats=hamer_feats)),
         ("dual_hands", lambda: run_dual_hands(str(vp))),
-        ("pointing_direction", lambda: run_pointing_direction(str(vp))),
         ("palm_orientation", lambda: run_palm_orientation(
             str(vp),
             lang=args.lang,
             ckpt_dir=Path(args.palm_ckpt_dir) if args.palm_ckpt_dir else None,
-            hamer_dir=Path(args.hamer_dir) if args.hamer_dir else None,
+            hamer_dir=hamer_dir_p,
+            hamer_feats=hamer_feats,
         )),
         ("location", lambda: run_location(str(vp))),
         ("movement", lambda: run_movement(str(vp))),

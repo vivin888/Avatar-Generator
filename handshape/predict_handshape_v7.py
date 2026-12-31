@@ -162,20 +162,78 @@ class HandshapeV7Predictor:
         state = torch.load(str(self.weights_dir / "v7_dgs_handshape_resnet.pth"), map_location=self.device, weights_only=True)
         self.model.load_state_dict(state)
         self.model.eval()
+        self.landmarker = None
 
-        opts = mp_vision.HandLandmarkerOptions(
-            base_options=mp_python.BaseOptions(model_asset_path=str(self.weights_dir / "hand_landmarker.task")),
-            num_hands=2,
-            min_hand_detection_confidence=0.35,
-            min_hand_presence_confidence=0.35,
-        )
-        self.landmarker = mp_vision.HandLandmarker.create_from_options(opts)
+    def _get_landmarker(self):
+        if self.landmarker is None:
+            opts = mp_vision.HandLandmarkerOptions(
+                base_options=mp_python.BaseOptions(
+                    model_asset_buffer=(self.weights_dir / "hand_landmarker.task").read_bytes()
+                ),
+                num_hands=2,
+                min_hand_detection_confidence=0.35,
+                min_hand_presence_confidence=0.35,
+            )
+            self.landmarker = mp_vision.HandLandmarker.create_from_options(opts)
+        return self.landmarker
+
+    def predict_from_hamer(
+        self,
+        kps_3d_seq: np.ndarray,
+        hand_pose_seq: np.ndarray,
+        wrist_2d_seq: Optional[np.ndarray] = None,
+    ) -> Dict:
+        """
+        High-accuracy V7 inference using true HaMeR 3D MANO keypoints (T, 21, 3)
+        and MANO hand_pose rotation matrices (T, 15, 3, 3) — exact match to
+        Active_Hybrid_Pipeline/pipeline_engine/local_hamer_pipeline.py (76.9% DGS).
+        """
+        T = len(kps_3d_seq)
+        if T == 0:
+            return {"handshape": "hamflathand", "modifiers": [], "confidence": 0.0, "top3": ["hamflathand"], "source": "hamer_3d"}
+
+        feats_128 = [
+            extract_128d_features(kps_3d_seq[t].astype(np.float32), hand_pose_seq[t].astype(np.float32))
+            for t in range(T)
+        ]
+        wrist_3d_list = [kps_3d_seq[t, 0].astype(np.float32) for t in range(T)]
+        vels = [0.0] + [float(np.linalg.norm(wrist_3d_list[t] - wrist_3d_list[t - 1])) for t in range(1, T)]
+        norm_vel = np.array(vels, dtype=np.float32) / (max(vels) + 1e-6)
+        if wrist_2d_seq is not None and len(wrist_2d_seq) == T:
+            elevs = np.array([1.0 - float(pt[1]) for pt in wrist_2d_seq], dtype=np.float32)
+        else:
+            elevs = np.array([-float(kps_3d_seq[t, 0, 1]) for t in range(T)], dtype=np.float32)
+
+        s_idx = max(0, int(T * 0.10))
+        e_idx = min(T, max(s_idx + 1, int(T * 0.90)))
+        apex_idx = s_idx + int(np.argmax(elevs[s_idx:e_idx] - 1.2 * norm_vel[s_idx:e_idx]))
+
+        w = np.exp(-0.5 * ((np.arange(T) - apex_idx) / 3.0) ** 2)
+        w /= w.sum() + 1e-6
+
+        with torch.no_grad():
+            x = torch.from_numpy(np.stack(feats_128, axis=0)).to(self.device)
+            probs = torch.softmax(self.model(x), dim=1).cpu().numpy()
+        w_probs = (probs * w[:, None]).sum(axis=0)
+        order = np.argsort(-w_probs)
+        pred_hs = self.hs_classes[int(order[0])]
+        mods = compute_finger_modifiers(kps_3d_seq[apex_idx].astype(np.float32), pred_hs)
+
+        return {
+            "handshape": pred_hs,
+            "modifiers": mods,
+            "confidence": round(float(w_probs[int(order[0])]), 4),
+            "top3": [self.hs_classes[int(i)] for i in order[:3]],
+            "probabilities": {self.hs_classes[i]: round(float(w_probs[i]), 4) for i in range(len(self.hs_classes))},
+            "source": "hamer_3d",
+        }
 
     def predict_video(self, video_path: str, max_frames: int = 32) -> Dict:
         cap = cv2.VideoCapture(video_path)
         if not cap.isOpened():
             raise RuntimeError(f"Could not open video: {video_path}")
 
+        landmarker = self._get_landmarker()
         total = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
         step = max(1, total // max_frames) if total > max_frames else 1
 
@@ -187,7 +245,7 @@ class HandshapeV7Predictor:
                 break
             if fi % step == 0:
                 rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
-                res = self.landmarker.detect(mp.Image(image_format=mp.ImageFormat.SRGB, data=rgb))
+                res = landmarker.detect(mp.Image(image_format=mp.ImageFormat.SRGB, data=rgb))
                 if res.hand_landmarks:
                     best_i = min(range(len(res.hand_landmarks)), key=lambda i: res.hand_landmarks[i][0].y)
                     lms = res.hand_world_landmarks[best_i] if res.hand_world_landmarks else res.hand_landmarks[best_i]
