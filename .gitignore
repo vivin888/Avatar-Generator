@@ -1,11 +1,24 @@
-# Python
+# ==============================================================================
+# Location-Improvements Branch .gitignore
+# Keeps ONLY Anatomical Location code, weights, cache, and 3 final docs.
+# ==============================================================================
+
+# Python & Bytecode
 __pycache__/
 *.py[cod]
 *$py.class
+*.pyd
 *.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments & Env Files
+.env
 .venv/
 venv/
 env/
+ENV/
 
 # Datasets, Videos & Raw Media (never commit training/testing videos)
 *.mp4
@@ -14,27 +27,70 @@ env/
 *.avi
 *.mkv
 *.webm
+FYP-DataSet/
 FYP-DataSet-main/
 downloaded_dgs_dataset/
 balanced_8tag_dataset/
 ori_dataset/
-Test_run_48_frame_by_frame/
+evaluation/sample_videos/
 
-# Feature Caches & Heavy Model Checkpoints (>100 MB GitHub limit)
+# Heavy & Unrelated Model Checkpoints / Caches
+*.ckpt
+*.ckpt.tmp
 *.pt
 *.pth
-*.ckpt
 *.joblib
 *.npz
 *.npy
 *.pkl
+*.pickle
+*.task
+hamer.ckpt
 cache_*/
 checkpoints/
 catboost_info/
-_v15_ram_cache.pt
+
+# Explicitly KEEP Location Module Weights & Training Cache (<100 MB each)
+!weights/v8_location_meta.json
+!weights/v8_location_mlp.pth
+!weights/v8_location_seq.pth
+!weights/v8_location_xgb.joblib
+!weights/v8_location_rf.joblib
+!weights/location_features_cache.npz
+
+# Exclude Non-Location Modules, Raw Prediction Dumps & Redundant Reports
+webapp/
+dataset_and_tag_research/
+hamer_3d_engine/
+vendor/
+case_2_use case_application_based_project/
+heuristics/gsigml_converter.py
+test_results/predictions_sigml/
+test_results/traces/
+test_results/batch_predictions*.json
+test_results/*.md
+!test_results/accuracies_all_tiers.md
+evaluation/*.csv
+evaluation/*.txt
+*_prediction.sigml
+*.pptx
+*.tex
+*.xlsx
+*.pdf
+*.url
+
+# Exclude Non-Consolidated / Unrelated Markdown Docs (keep 3 final docs + README)
+*.md
+!README.md
+!ANATOMICAL_LOCATION_FIXES.md
+!evaluation/location_training_report.md
+!test_results/accuracies_all_tiers.md
 
 # OS & Editor
 .DS_Store
 Thumbs.db
+ehthumbs.db
 .vscode/
 .idea/
+*.swp
+*.swo
