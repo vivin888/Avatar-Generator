@@ -65,6 +65,7 @@ Because the full multilingual dataset is **3.84 GB (11,017 files)** — larger t
 
 - **GitHub Dataset Repo:** https://github.com/SaiSriSatvic2005/FYP-DataSet
 - **Zenodo DOI Archive:** https://doi.org/10.5281/zenodo.23642173
+- **Augmented Dataset Repo:** https://huggingface.co/datasets/VijaySaravana/SignAtlas-Augmented/tree/main/FYP-DataSet-main
 
 To download the full dataset into your project folder:
 ```bash
