@@ -61,7 +61,7 @@ python run_sigml_generator.py path/to/your_video.mp4 --lang DGS --out-sigml outp
 
 ## Full Dataset (`FYP-DataSet`)
 
-Because the full multilingual dataset is **3.84 GB (11,017 files)** — larger than GitHub's single-repo limit — it is hosted in its own public dataset repository and Zenodo archive:
+Because the full multilingual dataset is **3.84 GB (11,017 files)** — larger than GitHub's single-repo limit — it is hosted in its own public dataset repository and Zenodo archive and augmented dataset which is used for training for movement module is hosted in Hugging Face:
 
 - **GitHub Dataset Repo:** https://github.com/SaiSriSatvic2005/FYP-DataSet
 - **Zenodo DOI Archive:** https://doi.org/10.5281/zenodo.23642173
