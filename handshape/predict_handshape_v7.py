@@ -120,24 +120,45 @@ def extract_128d_features(kps_3d: np.ndarray, hand_pose: Optional[np.ndarray] = 
 
 
 def compute_finger_modifiers(kps_3d: np.ndarray, base_hs: str) -> List[str]:
-    """Geometric thumb configuration and finger curl modifiers (NODE_C & NODE_D)."""
+    """
+    Geometric thumb configuration and per-joint finger bend modifiers matching CWASA h2s.xsl:
+      - hamfingerstraightmod -> mainbend="bent"      (400: MCP bent, PIP & DIP straight)
+      - hamfingerbendmod     -> mainbend="round"     (222: gentle overall curl across joints)
+      - hamfingerhookmod     -> mainbend="hooked"    (044: MCP straight, PIP & DIP sharply bent)
+      - hamdoublebent        -> mainbend="dblbent"   (440: MCP & PIP bent, DIP straight)
+      - hamdoublehooked      -> mainbend="dblhooked" (444: MCP, PIP & DIP all sharply bent)
+    Straight fingers (all joints ~0 deg) emit NO bend modifier.
+    """
     p0 = kps_3d[0]
     mods: List[str] = []
 
-    v_idx_prox = kps_3d[6] - kps_3d[5]
-    v_idx_dist = kps_3d[8] - kps_3d[7]
-    cos_idx = np.dot(v_idx_prox, v_idx_dist) / (np.linalg.norm(v_idx_prox) * np.linalg.norm(v_idx_dist) + 1e-6)
+    def _vcos(a: np.ndarray, b: np.ndarray) -> float:
+        return float(np.dot(a, b) / (np.linalg.norm(a) * np.linalg.norm(b) + 1e-6))
 
-    v_mid_prox = kps_3d[10] - kps_3d[9]
-    v_mid_dist = kps_3d[12] - kps_3d[11]
-    cos_mid = np.dot(v_mid_prox, v_mid_dist) / (np.linalg.norm(v_mid_prox) * np.linalg.norm(v_mid_dist) + 1e-6)
-    avg_cos = 0.5 * (cos_idx + cos_mid)
+    # Per-joint flexion for index (5-6-7-8) and middle (9-10-11-12) fingers
+    mcp_idx = _vcos(kps_3d[5] - p0, kps_3d[6] - kps_3d[5])
+    pip_idx = _vcos(kps_3d[6] - kps_3d[5], kps_3d[7] - kps_3d[6])
+    dip_idx = _vcos(kps_3d[7] - kps_3d[6], kps_3d[8] - kps_3d[7])
+
+    mcp_mid = _vcos(kps_3d[9] - p0, kps_3d[10] - kps_3d[9])
+    pip_mid = _vcos(kps_3d[10] - kps_3d[9], kps_3d[11] - kps_3d[10])
+    dip_mid = _vcos(kps_3d[11] - kps_3d[10], kps_3d[12] - kps_3d[11])
+
+    avg_mcp = 0.5 * (mcp_idx + mcp_mid)
+    avg_pip = 0.5 * (pip_idx + pip_mid)
+    avg_dip = 0.5 * (dip_idx + dip_mid)
 
     if base_hs != "hamfist":
-        if avg_cos < 0.20:
-            mods.append("hamfingerbendmod")
-        elif avg_cos > 0.88 and base_hs in ("hamflathand", "hamfinger2", "hamceeall", "hamfinger2345"):
-            mods.append("hamfingerstraightmod")
+        if avg_mcp < 0.60 and avg_pip > 0.75 and avg_dip > 0.75:
+            mods.append("hamfingerstraightmod")  # bent (400): MCP hinge with straight distal joints
+        elif avg_mcp < 0.50 and avg_pip < 0.45 and avg_dip < 0.45:
+            mods.append("hamdoublehooked")       # dblhooked (444)
+        elif avg_mcp < 0.55 and avg_pip < 0.45 and avg_dip > 0.70:
+            mods.append("hamdoublebent")         # dblbent (440)
+        elif avg_mcp > 0.75 and avg_pip < 0.35 and avg_dip < 0.35:
+            mods.append("hamfingerhookmod")      # hooked (044)
+        elif avg_pip < 0.55 and (avg_mcp < 0.85 or avg_dip < 0.70):
+            mods.append("hamfingerbendmod")      # round (222)
 
     hand_scale = np.linalg.norm(kps_3d[9] - p0) + 1e-6
     d_thumb_palm = np.linalg.norm(kps_3d[4] - kps_3d[9]) / hand_scale
