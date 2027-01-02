@@ -14,13 +14,14 @@ env/
 *.avi
 *.mkv
 *.webm
+FYP-DataSet/
 FYP-DataSet-main/
 downloaded_dgs_dataset/
 balanced_8tag_dataset/
 ori_dataset/
 Test_run_48_frame_by_frame/
 
-# Feature Caches & Heavy Model Checkpoints (>100 MB GitHub limit)
+# Feature Caches & Heavy / Unrelated Model Checkpoints (>100 MB GitHub limit)
 *.pt
 *.pth
 *.ckpt
@@ -28,6 +29,8 @@ Test_run_48_frame_by_frame/
 *.npz
 *.npy
 *.pkl
+*.task
+hamer.ckpt
 cache_*/
 checkpoints/
 catboost_info/
@@ -39,8 +42,14 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Allow lightweight V7 handshape weights inside handshape/weights/
+# Allow lightweight V7 handshape weights & optional 3D MANO support files
 !handshape/weights/
 !handshape/weights/v7_dgs_handshape_resnet.pth
 !handshape/weights/v7_encoders.json
 !handshape/weights/hand_landmarker.task
+!weights/
+!weights/MANO_RIGHT.pkl
+!hamer_3d_engine/
+!hamer_3d_engine/_DATA/
+!hamer_3d_engine/_DATA/data/
+!hamer_3d_engine/_DATA/data/mano_mean_params.npz
